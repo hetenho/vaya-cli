@@ -1,0 +1,12 @@
+[package]
+name = "vaya-cli"
+version = "0.1.0"
+edition = "2021"
+description = "A minimal, single-binary coding agent harness focused on low token usage"
+license = "MIT"
+repository = "https://github.com/hetenho/vaya-cli"
+
+[[bin]]
+name = "vaya"
+path = "src/main.rs"
+
